@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rvz-social": {
+      "type": "http",
+      "url": "https://web-production-be62416e.up.railway.app/api/mcp"
+    }
+  }
+}

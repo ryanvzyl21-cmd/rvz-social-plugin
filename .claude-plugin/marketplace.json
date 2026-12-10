@@ -1,0 +1,13 @@
+{
+  "name": "rvz-social",
+  "owner": {
+    "name": "RVZ International Group"
+  },
+  "plugins": [
+    {
+      "name": "rvz-social",
+      "source": "./rvz-social",
+      "description": "Social media and ad performance for Claude: connector, reporting skill and report commands."
+    }
+  ]
+}
