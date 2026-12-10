@@ -6,7 +6,8 @@ description: Analyse the user's social media and advertising performance through
 # RVZ Social reporting
 
 The RVZ Social connector exposes these tools: `list_accounts`, `list_connectors`, `get_data`, `get_summary`,
-`top_campaigns`, `sync_account`, `search` and `fetch`. Data is daily, one row per account, day and campaign (or post).
+`top_campaigns`, `sync_account`, `search`, `fetch`, `get_content_insights`, `list_drafts` and `create_draft`.
+Metrics are daily, one row per account, day and campaign (or post). Content insights work per post.
 
 ## Workflow
 
@@ -20,6 +21,18 @@ The RVZ Social connector exposes these tools: `list_accounts`, `list_connectors`
    - Best or worst campaigns or posts: `top_campaigns` with the metric that matters (`spend`, `roas`, `engagements`…).
 4. **Report.** Lead with the answer in one or two sentences, then a compact table, then two or three specific,
    actionable observations. State the date range used.
+
+## Content: what works and what to post next
+
+- "What content works", "best time to post", "why did reach drop": call `get_content_insights` (default 90 days,
+  optional `provider`). It ranks posts by engagement and groups them by format, weekday, hour (South African time),
+  caption length and hashtag count, with plain-language findings. Quote its numbers; with under 10 posts call the
+  patterns early signals.
+- Writing posts or ad plans: check `list_drafts` first (don't duplicate what's waiting; follow any change request),
+  base each draft on the insights, show the drafts to the user, and only then call `create_draft`, one call per draft.
+  Use `replacesDraftId` to revise a draft the user asked to change.
+- Drafts are **never published** by the connector. They wait for the user's approval in RVZ Social (Content page) or
+  in the RVZ Social Telegram bot. Always say so and give the review link the tool returns.
 
 ## Interpreting the numbers
 
@@ -46,3 +59,4 @@ The RVZ Social connector exposes these tools: `list_accounts`, `list_connectors`
 - Don't claim data exists for platforms that aren't connected.
 - Don't call `sync_account` repeatedly in a loop; one call per account per question at most.
 - Don't present estimated or provisional numbers as final.
+- Don't call `create_draft` before the user has seen and agreed to the drafts, and never describe a draft as posted.

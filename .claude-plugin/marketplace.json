@@ -7,7 +7,8 @@
     {
       "name": "rvz-social",
       "source": "./rvz-social",
-      "description": "Social media and ad performance for Claude: connector, reporting skill and report commands."
+      "description": "Social media and ad performance for Claude: connector, content insights, draft approvals, reporting skill and commands.",
+      "version": "1.1.0"
     }
   ]
 }

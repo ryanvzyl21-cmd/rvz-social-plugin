@@ -1,8 +1,8 @@
 {
   "name": "rvz-social",
   "displayName": "RVZ Social",
-  "version": "1.0.0",
-  "description": "Ask Claude about your social media and ad performance. Connects Facebook, Instagram, Meta Ads, Threads, TikTok, LinkedIn, YouTube, Snapchat Ads, Google Analytics 4, Google Ads, Search Console and Google Business Profile through RVZ Social, with a reporting skill and ready-made report commands.",
+  "version": "1.1.0",
+  "description": "Ask Claude about your social media and ad performance, see what content works, and draft posts for your approval. Connects Facebook, Instagram, Meta Ads, Threads, TikTok, TikTok Ads, LinkedIn, X, YouTube, Pinterest, Snapchat Ads, Google Analytics 4, Google Ads, Search Console and Google Business Profile through RVZ Social, with a reporting skill and ready-made commands.",
   "author": {
     "name": "RVZ International Group",
     "url": "https://web-production-be62416e.up.railway.app"
@@ -10,7 +10,7 @@
   "homepage": "https://web-production-be62416e.up.railway.app",
   "privacyPolicyUrl": "https://web-production-be62416e.up.railway.app/privacy",
   "termsOfServiceUrl": "https://web-production-be62416e.up.railway.app/terms",
-  "supportUrl": "https://web-production-be62416e.up.railway.app/docs",
+  "supportUrl": "https://web-production-be62416e.up.railway.app/help",
   "documentationUrl": "https://web-production-be62416e.up.railway.app/docs",
   "repository": "https://github.com/ryanvzyl21-cmd/rvz-social-plugin",
   "license": "Proprietary",
@@ -25,6 +25,10 @@
     "tiktok",
     "linkedin",
     "google ads",
-    "ga4"
+    "ga4",
+    "content",
+    "insights",
+    "drafts",
+    "approval"
   ]
 }
