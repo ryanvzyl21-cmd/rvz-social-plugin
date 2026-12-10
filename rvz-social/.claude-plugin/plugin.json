@@ -1,13 +1,17 @@
 {
   "name": "rvz-social",
+  "displayName": "RVZ Social",
   "version": "1.0.0",
   "description": "Ask Claude about your social media and ad performance. Connects Facebook, Instagram, Meta Ads, Threads, TikTok, LinkedIn, YouTube, Snapchat Ads, Google Analytics 4, Google Ads, Search Console and Google Business Profile through RVZ Social, with a reporting skill and ready-made report commands.",
   "author": {
     "name": "RVZ International Group",
     "url": "https://web-production-be62416e.up.railway.app"
   },
-  "homepage": "https://web-production-be62416e.up.railway.app/docs",
+  "homepage": "https://web-production-be62416e.up.railway.app",
   "privacyPolicyUrl": "https://web-production-be62416e.up.railway.app/privacy",
+  "termsOfServiceUrl": "https://web-production-be62416e.up.railway.app/terms",
+  "supportUrl": "https://web-production-be62416e.up.railway.app/docs",
+  "documentationUrl": "https://web-production-be62416e.up.railway.app/docs",
   "repository": "https://github.com/ryanvzyl21-cmd/rvz-social-plugin",
   "license": "Proprietary",
   "keywords": [
