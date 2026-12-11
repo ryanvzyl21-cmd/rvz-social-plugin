@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 — 2026-12-11
+
+- New data source: WhatsApp Business (messages sent, delivered and read, template clicks, and what Meta charged).
+  The skill explains how these map to the standard metrics. Connecting it needs Meta's approval, which is in progress.
+- Drafts can now also be approved in the RVZ Social assistant on WhatsApp, as well as Telegram.
+
 ## 1.1.0 — 2026-12-11
 
 - New connector tools: `get_content_insights` (what content works: format, day, hour, caption length, hashtags),

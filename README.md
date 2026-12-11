@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Ask Claude about your social media and ad performance, see what content works, and draft posts for your approval.</b><br>
-  Facebook, Instagram, Meta Ads, Threads, TikTok, TikTok Ads, LinkedIn, X, YouTube, Pinterest, Snapchat Ads, Google Analytics 4, Google Ads, Search Console and Google Business Profile, in one conversation.
+  Facebook, Instagram, Meta Ads, Threads, WhatsApp Business, TikTok, TikTok Ads, LinkedIn, X, YouTube, Pinterest, Snapchat Ads, Google Analytics 4, Google Ads, Search Console and Google Business Profile, in one conversation.
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@
 | `list_accounts` · `list_connectors` | What's connected, how fresh it is, and links to connect more. |
 | `get_summary` · `get_data` · `top_campaigns` | Totals with period comparison, breakdowns by day, platform, account or campaign, and best or worst performers. |
 | `get_content_insights` | Your top posts and what drives engagement: format, weekday, hour, caption length and hashtags. |
-| `list_drafts` · `create_draft` | Read your content queue and add post or ad-campaign drafts to it. **Drafts are never published**: you approve them in RVZ Social or with the Telegram bot. |
+| `list_drafts` · `create_draft` | Read your content queue and add post or ad-campaign drafts to it. **Drafts are never published**: you approve them in RVZ Social or with the RVZ Social assistant on Telegram or WhatsApp. |
 | `sync_account` · `search` · `fetch` | Refresh an account; search and fetch for deep research in ChatGPT and Claude. |
 
 ## Get started in 4 steps
@@ -54,7 +54,7 @@
 1. **[Create a free RVZ Social account](https://web-production-be62416e.up.railway.app/login?mode=signup)**: sign up with Microsoft (work, school or personal), Google or email. The Free plan needs no card.
 2. **Connect your platforms** on the Connections page. Each one uses that platform's own sign-in; RVZ Social never sees your passwords.
 3. **Install the plugin** and ask Claude, for example *"How did Instagram do last month compared with the month before?"*
-4. **Optional:** link the [RVZ Social Telegram bot](https://t.me/RVZSocial_bot) from your Profile page to approve drafts with one tap and get a 07:00 summary.
+4. **Optional:** link the RVZ Social assistant on [Telegram](https://t.me/RVZSocial_bot) or WhatsApp from your Profile page to approve drafts with one tap, check your numbers from a menu, and get a 07:00 summary.
 
 ### Install in Claude Code
 

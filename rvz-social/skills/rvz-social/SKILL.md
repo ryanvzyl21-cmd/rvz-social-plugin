@@ -1,6 +1,6 @@
 ---
 name: rvz-social
-description: Analyse the user's social media and advertising performance through the RVZ Social connector (Facebook, Instagram, Meta Ads, Threads, TikTok, TikTok Ads, LinkedIn, LinkedIn Ads, X, YouTube, Pinterest, Snapchat Ads, Google Analytics 4, Google Ads, Search Console, Google Business Profile). Use when the user asks how their posts, pages, channels, campaigns or ad spend are doing, wants a weekly or monthly report, wants to compare platforms or periods, or asks where budget is wasted.
+description: Analyse the user's social media and advertising performance through the RVZ Social connector (Facebook, Instagram, Meta Ads, Threads, WhatsApp Business, TikTok, TikTok Ads, LinkedIn, LinkedIn Ads, X, YouTube, Pinterest, Snapchat Ads, Google Analytics 4, Google Ads, Search Console, Google Business Profile). Use when the user asks how their posts, pages, channels, campaigns or ad spend are doing, wants a weekly or monthly report, wants to compare platforms or periods, or asks where budget is wasted.
 ---
 
 # RVZ Social reporting
@@ -32,7 +32,7 @@ Metrics are daily, one row per account, day and campaign (or post). Content insi
   base each draft on the insights, show the drafts to the user, and only then call `create_draft`, one call per draft.
   Use `replacesDraftId` to revise a draft the user asked to change.
 - Drafts are **never published** by the connector. They wait for the user's approval in RVZ Social (Content page) or
-  in the RVZ Social Telegram bot. Always say so and give the review link the tool returns.
+  in the RVZ Social assistant on Telegram or WhatsApp. Always say so and give the review link the tool returns.
 
 ## Interpreting the numbers
 
@@ -46,6 +46,9 @@ Metrics are daily, one row per account, day and campaign (or post). Content insi
 - Meta, TikTok Ads and Google Ads revise recent conversions for several days. Flag the last 3 days as provisional.
 - `impressions` means "views" for organic Instagram, Facebook and Threads, and "page views" for Google Analytics 4.
 - `reach` for GA4 is total users.
+- WhatsApp Business rows: `impressions` = messages sent, `reach` = delivered, `engagements` = template messages read,
+  `clicks` = template button and link clicks, `spend` = what Meta charged. Read rate = engagements / reach. Read and
+  click numbers cover template messages only, so they can be lower than delivered even when people do read replies.
 
 ## Good defaults
 

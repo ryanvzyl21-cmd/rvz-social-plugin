@@ -1,7 +1,7 @@
 {
   "name": "rvz-social",
   "displayName": "RVZ Social",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Ask Claude about your social media and ad performance, see what content works, and draft posts for your approval. Connects Facebook, Instagram, Meta Ads, Threads, TikTok, TikTok Ads, LinkedIn, X, YouTube, Pinterest, Snapchat Ads, Google Analytics 4, Google Ads, Search Console and Google Business Profile through RVZ Social, with a reporting skill and ready-made commands.",
   "author": {
     "name": "RVZ International Group",
