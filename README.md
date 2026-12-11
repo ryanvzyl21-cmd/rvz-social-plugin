@@ -73,7 +73,7 @@ https://web-production-be62416e.up.railway.app/api/mcp
 
 ## Plans
 
-Every plan, Free included, has the Claude and ChatGPT connector and the REST API. Paid plans add more sources, accounts, history and unlimited users. Start on the Free plan, no card needed. Coming from Windsor.ai? See [the price comparison](https://web-production-be62416e.up.railway.app/windsor-ai-alternative).
+Every plan, Free included, has the Claude and ChatGPT connector and the REST API. Paid plans add more sources, accounts, history and unlimited users. Start on the Free plan, no card needed.
 
 | Plan | Price (billed yearly) | Data sources | Refresh |
 |---|---|---|---|
